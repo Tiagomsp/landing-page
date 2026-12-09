@@ -27,13 +27,11 @@ body {
     margin: 0;
 }
 
-header {
-    background-color: #879fed;
-    padding: 20px;
-    display: flex;
-    align-items: center;
-    gap: 20px;
-    border-bottom: 1px solid #ddd;
+header .minilogo {
+    width: 60px !important;
+    height: auto !important;
+    max-width: 60px !important;
+    object-fit: contain;
 }
 
 header h1 {
