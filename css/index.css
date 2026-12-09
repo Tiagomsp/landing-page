@@ -1,21 +1,10 @@
 @import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
 
-* {
-    max-width: 100%;
+** {
+    box-sizing: border-box;
     margin: 0;
     padding: 0;
     font-family: "Google Sans", sans-serif;
-    font-optical-sizing: auto;
-    font-weight: <weight>;
-    font-style: normal;
-    font-variation-settings:
-        "GRAD" 0;
-    background-image: url("../Images/fundo.jpg");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-    color: #333;
 }
 
 
@@ -23,8 +12,11 @@
 body {
     font-family: Arial, sans-serif;
     background-color: #879fed;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
     color: #333;
-    margin: 0;
 }
 
 header {
@@ -47,11 +39,12 @@ header h1 {
 
 header .minilogo {
     display: block;
-    width: 60px !important;
-    height: 60px !important;
-    max-width: 60px !important;
+    width: 60px;
+    height: 60px;
+    max-width: 60px;
     object-fit: contain;
 }
+
 
 main {
     background-color: rgb(162, 156, 242);
