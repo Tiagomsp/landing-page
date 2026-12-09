@@ -112,6 +112,11 @@ h3 {
     min-height: 450px;
 }
 
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(1);
+}
+
 /* IMAGENS DOS PROJETOS */
 #projetos .project-img {
     display: block;
@@ -178,10 +183,10 @@ footer {
     }
 
     #projetos .project-img {
-        width: 100px !important;
-        height: 85px !important;
-        max-width: 100px !important;
-        max-height: 85px !important;
+        width: 140px !important;
+        height: 95px !important;
+        max-width: 140px !important;
+        max-height: 95px !important;
     }
 
     #projetos .carousel-inner,
