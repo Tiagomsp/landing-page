@@ -109,14 +109,15 @@ h3 {
 }
 
 .project-img {
-    width: 180px;
-    height: 140px;
+    width: 120px;
+    height: 100px;
     object-fit: contain;
-    margin-bottom: 20px;
+    margin-bottom: 15px;
 }
 
+
 .project-card p {
-    max-width: 600px;
+    max-width: 400px;
     margin: 12px auto;
 }
 
