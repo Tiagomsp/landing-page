@@ -1,6 +1,7 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
 
+/* CONFIGURAÇÕES GERAIS */
 * {
     box-sizing: border-box;
     margin: 0;
@@ -8,6 +9,7 @@
     font-family: "Google Sans", sans-serif;
 }
 
+/* FUNDO DA PÁGINA */
 body {
     font-family: Arial, sans-serif;
     background-color: #879fed;
@@ -18,22 +20,15 @@ body {
     color: #333;
 }
 
+/* CABEÇALHO */
 header {
     background-color: #879fed;
     padding: 20px;
     display: flex;
     align-items: center;
-    gap: 20px;
+    justify-content: flex-start;
+    gap: 15px;
     border-bottom: 1px solid #ddd;
-}
-
-header h1 {
-    font-size: 25px;
-    color: #24577a;
-    background-color: rgb(202, 199, 241);
-    padding: 25px;
-    margin-bottom: 20px;
-    border-radius: 6px;
 }
 
 header .minilogo {
@@ -42,8 +37,19 @@ header .minilogo {
     height: 60px;
     max-width: 60px;
     object-fit: contain;
+    flex-shrink: 0;
 }
 
+header h1 {
+    font-size: 25px;
+    color: #24577a;
+    background-color: rgb(202, 199, 241);
+    padding: 25px;
+    margin-bottom: 0;
+    border-radius: 6px;
+}
+
+/* CONTEÚDO PRINCIPAL */
 main {
     background-color: rgb(162, 156, 242);
     padding-top: 30px;
@@ -65,24 +71,14 @@ main {
 .foto-perfil {
     width: 160px;
     height: 160px;
+    max-width: 160px;
     object-fit: cover;
     border-radius: 50%;
     border: 3px solid #e9eef3;
+    flex-shrink: 0;
 }
 
-/* TELEMÓVEIS */
-@media (max-width: 576px) {
-    .sobre-mim {
-        flex-direction: column-reverse;
-        align-items: center;
-    }
-
-    .foto-perfil {
-        width: 120px;
-        height: 120px;
-    }
-}
-
+/* SECÇÕES */
 section {
     background-color: rgb(231, 230, 246);
     padding: 25px;
@@ -101,27 +97,45 @@ h3 {
     color: #24577a;
 }
 
-.project-card {
+/* CARROSSEL DE PROJETOS */
+#projetos .carousel-inner {
+    min-height: 450px;
+}
+
+#projetos .carousel-item {
+    min-height: 450px;
+}
+
+#projetos .project-card {
     text-align: center;
-    padding: 30px 60px;
-    min-height: 350px;
+    padding: 20px;
+    min-height: 450px;
 }
 
-.project-img {
-    display: inline-block;
-    width: 120px;
-    height: 100px;
-    max-width: 120px;
-    max-height: 100px;
+/* IMAGENS DOS PROJETOS */
+#projetos .project-img {
+    display: block;
+    width: 120px !important;
+    height: 100px !important;
+    max-width: 120px !important;
+    max-height: 100px !important;
     object-fit: contain;
-    margin-bottom: 15px;
+    margin: 0 auto 15px;
 }
 
-.project-card p {
-    max-width: 300px;
-    margin: 12px auto;
+/* TEXTO DOS PROJETOS */
+#projetos .project-card p {
+    max-width: 500px;
+    margin: 10px auto;
 }
 
+/* BOTÃO DOS PROJETOS */
+#projetos .project-card a {
+    display: inline-block;
+    margin-top: 10px;
+}
+
+/* RODAPÉ */
 footer {
     background-color: rgb(175, 173, 242);
     text-align: center;
@@ -130,12 +144,48 @@ footer {
     border-top: 1px solid #ddd;
 }
 
+/* TELEMÓVEIS */
 @media (max-width: 576px) {
-    header h1 {
-        font-size: 19px;
+
+    header {
+        gap: 10px;
+        padding: 15px;
     }
 
-    .project-card {
-        padding: 25px 35px;
+    header .minilogo {
+        width: 45px;
+        height: 45px;
+        max-width: 45px;
+    }
+
+    header h1 {
+        font-size: 19px;
+        padding: 15px;
+    }
+
+    .sobre-mim {
+        flex-direction: column-reverse;
+        align-items: center;
+    }
+
+    .foto-perfil {
+        width: 120px;
+        height: 120px;
+    }
+
+    #projetos .project-card {
+        padding: 20px 35px;
+    }
+
+    #projetos .project-img {
+        width: 100px !important;
+        height: 85px !important;
+        max-width: 100px !important;
+        max-height: 85px !important;
+    }
+
+    #projetos .carousel-inner,
+    #projetos .carousel-item {
+        min-height: 480px;
     }
 }
